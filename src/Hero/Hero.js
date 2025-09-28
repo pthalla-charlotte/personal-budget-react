@@ -1,12 +1,15 @@
-import React from 'react';
+import React from "react";
+import "./Hero.scss";
 
 function Hero() {
-
   return (
-   <div className="hero">
+    <section className="hero">
+      <div className="hero-content">
         <h1>Personal Budget</h1>
-        <h2>A personal-budget management app</h2>
-    </div>
+        <p>A simple app to manage your expenses and stay on track</p>
+        <button>Get Started</button>
+      </div>
+    </section>
   );
 }
 

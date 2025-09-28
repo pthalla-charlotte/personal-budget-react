@@ -1,0 +1,37 @@
+.hero {
+  background: linear-gradient(135deg, #4d5791, #6b7bc6);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+  border-radius: 0 0 20px 20px;
+
+  .hero-content {
+    max-width: 700px;
+    margin: 0 auto;
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    button {
+      padding: 12px 24px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 8px;
+      background-color: #ff6b6b;
+      color: white;
+      cursor: pointer;
+      transition: background 0.2s;
+
+      &:hover {
+        background-color: #e95b5b;
+      }
+    }
+  }
+}

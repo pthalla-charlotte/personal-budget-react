@@ -1,0 +1,128 @@
+$primary: #4d5791;
+$secondary: #b4c6f0;
+$text-color: #333;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 10px;
+  font-family: Tahoma, Arial;
+  margin: 0;
+  background: #f5f6fa;
+}
+
+nav {
+  width: 100%;
+  background-color: $primary;
+  height: 44px;
+  padding: 0 40px;
+}
+
+nav ul,
+nav ul li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: inline-block;
+}
+
+nav ul li a {
+  display: block;
+  padding: 0 20px;
+  line-height: 44px;
+  font-size: 1.4em;
+  text-decoration: none;
+  color: #fff;
+  margin: 0;
+
+  &:hover {
+    background-color: white;
+    color: $primary;
+  }
+}
+
+.hero {
+  height: 350px;
+  background-color: $secondary;
+  background: url("assets/bg.png") no-repeat center bottom / 400px; 
+  padding-top: 40px;
+
+  h1 {
+    color: #fff;
+    font-size: 4.2em;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  h2 {
+    color: $primary;
+    text-align: center;
+  }
+}
+
+main {
+  padding: 40px;
+  width: 100%;
+}
+
+footer {
+  height: 50px;
+  background-color: $secondary;
+  padding: 40px;
+  text-align: center;
+}
+
+.center {
+  text-align: center;
+}
+
+.page-area {
+  max-width: 768px;
+  display: inline-block;
+}
+
+
+.charts-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  gap: 30px;
+  padding: 40px;
+  align-items: start;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr; 
+  }
+}
+
+.chartBox {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+
+  canvas {
+    max-width: 300px; 
+    margin: 0 auto;
+  }
+
+  svg {
+    display: block;
+    margin: 0 auto;
+  }
+}
+
+.budgetData {
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 20px;
+  font-size: 1.2em;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+
+  ul {
+    padding-left: 20px;
+  }
+}
